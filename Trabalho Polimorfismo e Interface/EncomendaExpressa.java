@@ -3,12 +3,14 @@ public class EncomendaExpressa extends EncomendaNormal {
     private String foneContato;
 
     public EncomendaExpressa(int numeroPedido, String dataPostagem, float peso, int prazoEntrega, String foneContato) {
+        //esse super serve pra chamar construtor da expressanormal, e passar esse 3 valora pra ele guarda la dentro
         super(numeroPedido, dataPostagem, peso);
         this.prazoEntrega = prazoEntrega;
         this.foneContato = foneContato;
     }
 
     @Override
+    // esse override aqui serve para sobrescrever o metodo calcularFrete da classe EncomendaNormal, pois encomenda expressa tem um calculo diferente
     public float calcularFrete(float precoKg) {
         float valorBase = super.calcularFrete(precoKg);
         if (this.prazoEntrega <= 2) {

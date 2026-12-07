@@ -26,7 +26,7 @@ public class Principal {
 
                 case 1:
                     String arqDados;
-                    System.out.println("Digitig.ce o arquivo de encomendas:");
+                    System.out.println("Digite o arquivo de encomendas:");
                     arqDados = leitor.readLine();
                     transportadora.importarDados(arqDados);
                     break;

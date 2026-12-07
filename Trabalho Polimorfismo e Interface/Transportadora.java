@@ -19,7 +19,7 @@ public class Transportadora implements ImportacaoArquivos {
 
         while (linha != null) {
             if (!linha.trim().equals("")) {
-                String[] partes = linha.split(";", -1);
+                String[] partes = linha.split(";");
                 String tipo = partes[1].trim();
                 float valor = Float.parseFloat(partes[2].trim().replace(",", "."));
 
